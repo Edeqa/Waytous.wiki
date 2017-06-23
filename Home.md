@@ -1,1 +1,1 @@
-Welcome to the WhereAmINow wiki!
+Welcome to the Waytous wiki!
